@@ -1,0 +1,44 @@
+{{ define "main" }}
+<!-- News & Events list, newest first. Changed from the theme: posts with "gallery" in the front matter
+     also show up to four photos (pick them with gallery_preview). -->
+<article>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12 post-container">
+                {{ .Content }}
+
+                <div class="news-list">
+                {{ range .Pages.ByDate.Reverse }}
+                    <div class="news-item">
+                        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                        <p class="news-meta">{{ .Date.Format "2 January 2006" }}{{ with .Params.subtitle }} &middot; {{ . }}{{ end }}</p>
+                        <p>{{ .Summary | plainify | truncate 240 }}</p>
+                        {{- $post := . }}
+                        {{- with .Params.gallery }}
+                        {{- $imgs := slice -}}
+                        {{- range resources.Match (printf "%s/*" (strings.TrimSuffix "/" .)) -}}
+                          {{- if eq .MediaType.MainType "image" }}{{ $imgs = $imgs | append . }}{{ end -}}
+                        {{- end -}}
+                        {{- $imgs = sort $imgs "Name" -}}
+                        {{- /* optional: choose the photos with gallery_preview (file names) in the post's front matter */ -}}
+                        {{- with $post.Params.gallery_preview -}}
+                          {{- $pick := . -}}
+                          {{- $chosen := slice -}}
+                          {{- range $pick -}}{{- $n := . -}}{{- range $imgs -}}{{- if eq (path.Base .Name) $n -}}{{- $chosen = $chosen | append . -}}{{- end -}}{{- end -}}{{- end -}}
+                          {{- $imgs = $chosen -}}
+                        {{- end -}}
+                        {{- $imgs = first 4 $imgs -}}
+                        {{- if $imgs }}
+                        <a class="news-photos" href="{{ $post.RelPermalink }}#photo-gallery" aria-label="Photo gallery">
+                          {{- range $imgs }}{{ $t := .Fill "480x360 Center q75" }}<img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy">{{ end }}
+                        </a>
+                        {{- end }}
+                        {{- end }}
+                    </div>
+                {{ end }}
+                </div>
+            </div>
+        </div>
+    </div>
+</article>
+{{ end }}

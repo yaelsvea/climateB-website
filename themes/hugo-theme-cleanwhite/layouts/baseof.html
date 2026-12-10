@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode }}">
+{{ partial "head.html" . }}
+{{ partial "nav.html" . }}
+<!-- Page Header -->
+{{ block "header" .}}
+<header class="intro-header" style="background-image: url('{{ .Params.header_image | default .Site.Params.header_image | relURL }}');{{ with .Params.header_position }} background-position: {{ . }};{{ end }}">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 ">
+                <div class="site-heading">
+                    {{ if .IsHome }}<h1>{{ .Site.Title }}</h1>{{ else }}<h1>{{ .Title }}</h1>{{ end }}
+                    <!--<hr class="small">-->
+		    {{ if .IsHome }}<span class="subheading">{{ .Site.Params.slogan }}</span>{{ else if .Params.subtitle }}<span class="subheading">{{ .Params.subtitle }}</span>{{ end }}
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+{{ end }}
+
+{{ block "main" . }}
+{{ end }}
+
+{{ partial "footer.html" . }}
+{{ if .Store.Get "hasMermaid" }}
+  <!-- Use the UMD build instead of ESM so Cloudflare won't rewrite it -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"
+          data-cfasync="false" defer></script>
+  <script data-cfasync="false" defer>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({ startOnLoad: true, securityLevel: 'loose' });
+    });
+  </script>
+{{ end }}
+</body>
+</html>

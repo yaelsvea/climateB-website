@@ -1,0 +1,11 @@
+{{- /*
+  Home page: the Markdown inside on the left, a photo on the right that is as tall as the text.
+  {{< home-split src="img/..." alt="..." caption="..." >}} ... {{< /home-split >}}
+*/ -}}
+<div class="home-split">
+  <div class="home-split-text">{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+  <figure class="home-split-fig cb-fig">
+    <img src="{{ .Get "src" }}" alt="{{ .Get "alt" }}">
+    {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
+</div>

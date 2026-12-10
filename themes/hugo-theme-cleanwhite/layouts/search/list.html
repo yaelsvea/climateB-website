@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="container">
+    <div class="row">
+        <!-- USE SIDEBAR -->
+        <!-- Post Container -->
+   	    <div class="
+            col-xs-12 post-container
+        ">
+        {{ if .Site.Params.algolia_search }}
+            {{ partial "search-algolia.html" . }}
+        {{ else }}
+            {{ partial "search-pagefind.html" . }}
+        {{ end }}
+       	</div>
+        
+	</div>
+</div>
+{{ end }}

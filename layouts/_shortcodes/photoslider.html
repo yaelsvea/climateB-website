@@ -1,0 +1,26 @@
+{{- /*
+  Photo slider: {{< photoslider dir="img/symposium" >}}
+  Shows all photos in assets/<dir>/ in file-name order, resized by Hugo, whole inside a 4:3 frame
+  (blurred copy behind). No lazy loading: Safari didn't load the hidden slides reliably.
+*/ -}}
+{{- $dir := strings.TrimSuffix "/" (.Get "dir" | default "img/symposium") -}}
+{{- $imgs := slice -}}
+{{- range resources.Match (printf "%s/*" $dir) -}}
+  {{- if eq .MediaType.MainType "image" -}}{{- $imgs = $imgs | append . -}}{{- end -}}
+{{- end -}}
+{{- $imgs = sort $imgs "Name" -}}
+{{- if $imgs -}}
+<div class="cs-slider cs-photos" role="group" aria-roledescription="carousel" aria-label="Photo gallery">
+  <div class="cs-slides">
+    {{- range $i, $img := $imgs -}}
+    {{- $r := $img.Fit "1400x1050 q80" -}}
+    {{- $bg := $img.Fit "320x240 q50" }}
+    <div class="cs-slide">
+      <figure class="cs-media" style="--bg: url('{{ $bg.RelPermalink }}')"><img src="{{ $r.RelPermalink }}" width="{{ $r.Width }}" height="{{ $r.Height }}" alt="Photo {{ add $i 1 }} of {{ len $imgs }}"></figure>
+    </div>
+    {{- end }}
+  </div>
+</div>
+{{- else -}}
+<p><em>The photos will appear here: put them into the folder assets/{{ $dir }}/</em></p>
+{{- end -}}
