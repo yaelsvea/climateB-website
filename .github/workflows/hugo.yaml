@@ -42,7 +42,10 @@ jobs:
         env:
           HUGO_ENVIRONMENT: production
         run: |
-          hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+          # Always build with https: if the address starts with http, browsers
+          # block the site's own styles and scripts on the https page.
+          BASE="${{ steps.pages.outputs.base_url }}"
+          hugo --gc --minify --baseURL "${BASE/#http:/https:}/"
       - name: Upload site
         uses: actions/upload-pages-artifact@v5
         with:
