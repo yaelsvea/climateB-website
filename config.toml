@@ -32,7 +32,7 @@ preserveTaxonomyNames = true
   omit_categories = true
 
   # Own styles and scripts. Raise the ?v= number after changing a file so browsers load the new version.
-  custom_css = ["css/climateb.css?v=43"]
+  custom_css = ["css/climateb.css?v=44"]
   custom_js = ["js/climateb-slider.js?v=2", "js/climateb-reveal.js?v=3"]
 
   # Features switched off

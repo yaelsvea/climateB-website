@@ -250,10 +250,9 @@
 footer.cb-footer { margin-top: 60px; padding: 44px 0 36px; border-top: 1px solid #e6e6e6; }
 .cb-footer-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 56px; }
 .cb-footer-logos img { display: block; width: auto; }
-.cb-logo-hsg { height: 56px; }
-.cb-logo-snis { height: 70px; }
+.cb-logo-hsg, .cb-logo-snis { height: 46px; }
 .cb-footer-copy { margin: 26px 0 0; font-size: 13px; line-height: 1.7; color: #999; }
-@media (max-width: 575px) { .cb-footer-logos { gap: 20px 32px; } .cb-logo-hsg { height: 38px; } .cb-logo-snis { height: 48px; } }
+@media (max-width: 575px) { .cb-footer-logos { gap: 20px 32px; } .cb-logo-hsg, .cb-logo-snis { height: 32px; } }
 
 /* ---- Figure with caption ---- */
 .cb-fig { max-width: 900px; margin: 36px auto 40px; }
