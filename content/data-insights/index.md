@@ -125,7 +125,7 @@ title: "Data & Insights"
 <div class="di-view">
 <div data-cb-chart="initiative-count" data-src="../climateb-data/" data-header="false" data-from="2015" data-initiatives="PRB|NZBA|SBTi|PCAF" data-title="Bank membership in climate-related initiatives, 2015–2025" data-note="Number of member banks at the end of each year; each bank is counted once."></div>
 </div>
-<p class="dv-src2">Source: climateB dataset (2013–2025).</p>
+<p class="dv-src2">Source: climateB dataset (2013–2025). Note: leaving includes withdrawals, mergers and exits for non-compliance.</p>
 <div class="di-info dv-take">
 <p>Membership grew quickly from 2019 onwards: more than 150 banks signed the PRB in its first year, and PCAF has grown every year since, to 353 member banks in 2025. NZBA is the exception: after peaking at 143 banks in 2023, it lost members in 2024 and 2025, when several large US banks left the alliance.</p>
 </div>
