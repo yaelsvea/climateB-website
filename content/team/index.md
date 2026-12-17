@@ -26,7 +26,7 @@ title: "Team"
     <p class="team-text"><a href="https://www.unisg.ch/de/universitaet/ueber-uns/organisation/detail/person-id/832b7aef-b50f-4355-9cb4-2f144266201b/">Postdoctoral researcher at the Institute of Responsible Innovation, Sustainability and Energy (RISE-HSG)</a>. Research on consumer preferences, business model innovation, and investor decision-making - applied to net-zero transitions in energy and mobility.</p>
   </div>
   <div class="team-card">
-    <img src="../img/team/bingyi-xie.jpg" alt="Bingyi Xie">
+    <img src="../img/team/bingyi-xie-2.jpg" alt="Bingyi Xie">
     <h3>Bingyi Xie</h3>
     <p class="team-title">Doctoral Student</p>
     <p class="team-role">Principal member</p>
