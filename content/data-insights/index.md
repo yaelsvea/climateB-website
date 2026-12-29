@@ -125,7 +125,7 @@ title: "Data & Insights"
 <div class="di-view">
 <div data-cb-chart="initiative-count" data-src="../climateb-data/" data-header="false" data-from="2015" data-initiatives="PRB|NZBA|SBTi|PCAF" data-title="Bank membership in climate-related initiatives, 2015–2025" data-note="Number of member banks at the end of each year; each bank is counted once."></div>
 </div>
-<p class="dv-src2">Source: climateB dataset (2013–2025). Note: leaving includes withdrawals, mergers and exits for non-compliance.</p>
+<p class="dv-src2">Source: climateB dataset (2013–2025). Note: leaving includes withdrawals, mergers and exits for non-compliance. NZBA: on 3 October 2025, its remaining members voted to end the alliance as a membership organisation; it ceased operations and its guidance continues as a public framework (<a href="https://www.esgdive.com/news/nzba-votes-to-cease-all-operations-abandon-membership-model/801935/">ESG Dive</a>). The figures still count banks that had not left before the vote as members at the end of 2025.</p>
 <div class="di-info dv-take">
 <p>Membership grew quickly from 2019 onwards: more than 150 banks signed the PRB in its first year, and PCAF has grown every year since, to 353 member banks in 2025. NZBA is the exception: after peaking at 143 banks in 2023, it lost members in 2024 and 2025, when several large US banks left the alliance.</p>
 </div>
@@ -140,7 +140,7 @@ title: "Data & Insights"
 <p class="dv-help">Choose an initiative above the chart.</p>
 <div data-cb-chart="initiative-flows" data-src="../climateb-data/" data-header="false" data-from="2015" data-initiatives="PRB|NZBA|SBTi|PCAF" data-initiative="PRB" data-title="Banks joining and leaving climate-related initiatives, 2015–2025" data-note="All banks in the climateB membership list. A bank counts as joined in the year it first appears as a member at the end of the year, and as left in the year it no longer does."></div>
 </div>
-<p class="dv-src2">Source: climateB dataset (2013–2025). Note: “Banks that left” includes withdrawals, mergers and exits for non-compliance.</p>
+<p class="dv-src2">Source: climateB dataset (2013–2025). Note: “Banks that left” includes withdrawals, mergers and exits for non-compliance. NZBA: on 3 October 2025, its remaining members voted to end the alliance as a membership organisation; it ceased operations and its guidance continues as a public framework (<a href="https://www.esgdive.com/news/nzba-votes-to-cease-all-operations-abandon-membership-model/801935/">ESG Dive</a>). The figures still count banks that had not left before the vote as members at the end of 2025.</p>
 <div class="di-info dv-take">
 <p>Accession to the four initiatives followed distinct patterns. PRB and NZBA recorded their largest intake in their launch year (157 banks in 2019 and 101 in 2021), followed by considerably smaller annual intakes. PCAF, by contrast, grew continuously, adding between 51 and 87 banks per year since 2021, while accession to SBTi peaked in 2022 with 36 banks. Withdrawals rose markedly in 2024 and 2025: over these two years, 27 banks left the PRB, 26 left NZBA, 13 left SBTi and 11 left PCAF. In 2025, exits exceeded new accessions in PRB, NZBA and SBTi, while PCAF continued to grow.</p>
 </div>
@@ -155,7 +155,7 @@ title: "Data & Insights"
 <p class="dv-help">Hover over a bank for the details.</p>
 <div data-cb-chart="initiative-timeline" data-src="../climateb-data/" data-header="false" data-banks="gsib" data-from="2015" data-initiatives="PRB|NZBA|SBTi|PCAF" data-initiative="PRB" data-title="Membership of the G-SIBs in climate-related initiatives, 2015–2025"></div>
 </div>
-<p class="dv-src2">Source: climateB dataset (2013–2025). Note: leaving includes withdrawals, mergers and exits for non-compliance.</p>
+<p class="dv-src2">Source: climateB dataset (2013–2025). Note: leaving includes withdrawals, mergers and exits for non-compliance. NZBA: on 3 October 2025, its remaining members voted to end the alliance as a membership organisation; it ceased operations and its guidance continues as a public framework (<a href="https://www.esgdive.com/news/nzba-votes-to-cease-all-operations-abandon-membership-model/801935/">ESG Dive</a>). The figures still count banks that had not left before the vote as members at the end of 2025.</p>
 <div class="di-info dv-take">
 <p>Among these banks, membership spread fast: in 2019, 13 of the 28 banks belonged to none of the four initiatives, by 2021 only 3. Since then the trend has partly reversed, above all in NZBA, which counted 22 of these banks as members in 2023 and 8 in 2025.</p>
 </div>
